@@ -1,0 +1,21 @@
+src/pipecat/services/soniox/stt.py
+  s_a7cdd3288f5f95::t_e93e67c200dd09 586-590
+tests/test_soniox_stt.py
+  s_a7cdd3288f5f95::t_122bf62eaac30a 33,54,57,1277-1308
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "074f710b1d7f387e5eb5640f2e838799f1949818",
+  "prompts": {},
+  "sessions": {
+    "s_a7cdd3288f5f95": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f3771887-edd1-4d16-a427-5c1dc3b4cc85",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Amit Bhakt <yashubhakt@gmail.com>"
+    }
+  }
+}
