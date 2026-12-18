@@ -1,0 +1,27 @@
+tests/test_stt_idle_parking.py
+  s_a7cdd3288f5f95::t_de32407013e508 89-90,99-100,145-146,167-168,349-473
+src/pipecat/services/stt_idle_parking.py
+  s_a7cdd3288f5f95::t_1b1924f9e98329 370
+  s_a7cdd3288f5f95::t_72968e7edc05a4 23-24,133,135-141,144,149-164,167,173,202,234,239-241,258-259,264,268-271,300,315,318,325-327,329-333,339-340,342-347,350-353,368,371,374-383,401-402,405,417,431,434,440-443,475-476,486-488,499,507,519
+  s_a7cdd3288f5f95::t_e3122c3f6e019e 235-237,260-262,348-349,355-365,524-529
+src/pipecat/services/stt_service.py
+  ai_agent 768-769
+  s_a7cdd3288f5f95::t_1b1924f9e98329 771,815-823,912
+  s_a7cdd3288f5f95::t_e3122c3f6e019e 773-781
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "51fbcc26b3d53762eb5b4aa1d2f23b54bd6f215c",
+  "prompts": {},
+  "sessions": {
+    "s_a7cdd3288f5f95": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f3771887-edd1-4d16-a427-5c1dc3b4cc85",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Amit Bhakt <yashubhakt@gmail.com>"
+    }
+  }
+}
