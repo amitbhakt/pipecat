@@ -1,0 +1,29 @@
+src/pipecat/services/soniox/stt.py
+  s_a7cdd3288f5f95::t_b938df3bc7f404 702,706
+src/pipecat/services/stt_idle_parking.py
+  s_a7cdd3288f5f95::t_6bee2dd2a4ac3c 10-13,32,40-42,99-104,110-116,119,127-128,130-132,137,139,146,150,153-154,158-163,165-166,172,177,187-206,217-222,226,238-239,241,252-253,267,270-271,274,276,278-281,284,286,289,294-295,304,309,311-313,326-327,330-334,344,347,355-358,362,366-367,371,380-387,389,397-403,410,412-422,424,426-437,441-442,449-458,474,478-479
+src/pipecat/services/deepgram/flux/stt_base.py
+  s_a7cdd3288f5f95::t_b938df3bc7f404 632-637
+tests/test_stt_idle_parking.py
+  s_a7cdd3288f5f95::t_b938df3bc7f404 186
+  s_a7cdd3288f5f95::t_cbf3c87e794b74 87-91,128-129,182-184,524-564
+src/pipecat/services/stt_service.py
+  s_a7cdd3288f5f95::t_901393e7c64079 49,765-768,771,797-799,810,1026-1027,1049-1052
+  s_a7cdd3288f5f95::t_b938df3bc7f404 1220-1221,1225,1227,1246,1248
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "5a06264bc69619a14360b8d218e16becda000845",
+  "prompts": {},
+  "sessions": {
+    "s_a7cdd3288f5f95": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f3771887-edd1-4d16-a427-5c1dc3b4cc85",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Amit Bhakt <yashubhakt@gmail.com>"
+    }
+  }
+}
