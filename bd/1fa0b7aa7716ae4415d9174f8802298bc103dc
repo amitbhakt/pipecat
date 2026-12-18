@@ -1,0 +1,40 @@
+src/pipecat/services/elevenlabs/stt.py
+  s_aeb18f4b94d693::t_0838474e872404 32,658-668
+tests/test_stt_audio_gate.py
+  s_aeb18f4b94d693::t_979ab7b32079f3 1-9,11-20,23-26,28-47,49-78,82-96,98-127,129-263,269-273,278-290,292-304,306,308-310,314-340
+  s_aeb18f4b94d693::t_a598389e6e19bf 27,305,307,311-313
+  s_aeb18f4b94d693::t_0d703616ac50f7 10,22,79-81,97,264-268,274-277,291
+  s_aeb18f4b94d693::t_4fffaf52048224 21,48,128
+src/pipecat/services/stt_service.py
+  s_aeb18f4b94d693::t_5f3a0d2993eeac 35,44,787
+  s_aeb18f4b94d693::t_5df100b88ec20a 758-760,1270-1277
+  s_aeb18f4b94d693::t_e49974cd0e06ec 32,255-258,761-767,781-784,788-791,899-911,928-932
+src/pipecat/processors/audio/stt_audio_gate.py
+  s_aeb18f4b94d693::t_bd3e933cc07c0e 21-22,42,47,52-53,55-58,60-61,63-97,156,166-167,179,183,186,189-191,196-221,228-230,243-244,249
+  s_aeb18f4b94d693::t_412bb338a25f15 1-20,23-41,43-46,48-51,54,59,62,98-155,157-165,168-178,180-182,184-185,187-188,192-195,222-227,231-242,245-248,250
+src/pipecat/services/soniox/stt.py
+  s_aeb18f4b94d693::t_a85b52edf74ad9 511-522
+  s_aeb18f4b94d693::t_cc65ef354a4cc3 30
+src/pipecat/services/nvidia/stt.py
+  s_aeb18f4b94d693::t_0838474e872404 31,495-502
+src/pipecat/frames/frames.py
+  s_aeb18f4b94d693::t_a72583bccb4f92 2401
+  s_aeb18f4b94d693::t_5f3a0d2993eeac 2130-2156,2158,2161-2163
+  s_aeb18f4b94d693::t_9b5483d01051a8 29,2157,2159-2160,2164-2174,2367-2384,2396-2397
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "bd1fa0b7aa7716ae4415d9174f8802298bc103dc",
+  "prompts": {},
+  "sessions": {
+    "s_aeb18f4b94d693": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f081133f-6d27-415e-8bb1-ce8249b90864",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
