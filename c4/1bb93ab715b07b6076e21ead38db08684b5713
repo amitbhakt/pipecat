@@ -1,0 +1,22 @@
+tests/test_stt_idle_parking.py
+  s_a7cdd3288f5f95::t_a177bf1e96bb35 106,117,192-193,571-615
+src/pipecat/services/stt_idle_parking.py
+  s_a7cdd3288f5f95::t_e82cc762041831 105-106,254,271,284,315,334,337,358-361,364-365,433-437,439-447,449-452
+  s_a7cdd3288f5f95::t_a177bf1e96bb35 448
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "c41bb93ab715b07b6076e21ead38db08684b5713",
+  "prompts": {},
+  "sessions": {
+    "s_a7cdd3288f5f95": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f3771887-edd1-4d16-a427-5c1dc3b4cc85",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Amit Bhakt <yashubhakt@gmail.com>"
+    }
+  }
+}
