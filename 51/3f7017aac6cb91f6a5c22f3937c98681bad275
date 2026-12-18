@@ -1,0 +1,24 @@
+src/pipecat/services/cartesia/turns/stt.py
+  s_a7cdd3288f5f95::t_fbad435c466f84 279-299
+src/pipecat/services/soniox/stt.py
+  s_a7cdd3288f5f95::t_5e3bdc6fb53ac3 65-67,555-586,592-593,697-702
+  s_a7cdd3288f5f95::t_7f63dd1cbdb39b 587-591
+src/pipecat/services/deepgram/flux/stt_base.py
+  s_a7cdd3288f5f95::t_40075d4bcf52c0 29,336-339,366-396,630-632,981-983
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "513f7017aac6cb91f6a5c22f3937c98681bad275",
+  "prompts": {},
+  "sessions": {
+    "s_a7cdd3288f5f95": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f3771887-edd1-4d16-a427-5c1dc3b4cc85",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Amit Bhakt <yashubhakt@gmail.com>"
+    }
+  }
+}
