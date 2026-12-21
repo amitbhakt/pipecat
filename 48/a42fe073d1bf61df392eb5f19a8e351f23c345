@@ -1,0 +1,24 @@
+changelog/7432.added.md
+  s_a7cdd3288f5f95::t_87c95a0aff7b0d 1
+tests/test_assemblyai_stt.py
+  s_a7cdd3288f5f95::t_315f57f95170a3 32-33,39,46,1949-2016
+  s_a7cdd3288f5f95::t_7349f8fe94d522 47
+src/pipecat/services/assemblyai/stt.py
+  s_a7cdd3288f5f95::t_dd06313302446e 1017-1047
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "48a42fe073d1bf61df392eb5f19a8e351f23c345",
+  "prompts": {},
+  "sessions": {
+    "s_a7cdd3288f5f95": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f3771887-edd1-4d16-a427-5c1dc3b4cc85",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Amit Bhakt <yashubhakt@gmail.com>"
+    }
+  }
+}
